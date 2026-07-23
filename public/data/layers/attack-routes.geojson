@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"id":"south-approach-triangle","confidence":"inferred"},"geometry":{"type":"LineString","coordinates":[[345,310],[350,245],[353,185],[356,123]]}},
+{"type":"Feature","properties":{"id":"south-east-approach-sandy","confidence":"inferred"},"geometry":{"type":"LineString","coordinates":[[465,300],[445,220],[425,170],[408,132]]}},
+{"type":"Feature","properties":{"id":"east-approach-sniper","confidence":"inferred"},"geometry":{"type":"LineString","coordinates":[[560,180],[530,120],[487,48]]}}
+]}

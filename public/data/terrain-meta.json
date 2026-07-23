@@ -1,0 +1,18 @@
+{
+  "name": "Triangle Hill Complex canonical terrain foundation v3",
+  "gridSize": 512,
+  "sourceMapPixels": [600, 516],
+  "worldWidthMeters": 6454.588235294118,
+  "worldDepthMeters": 5550.945882352941,
+  "elevationMinMeters": 200.0,
+  "elevationMaxMeters": 600.0,
+  "north": "negative Z / top of source map",
+  "landmarks": [
+    {"id":"triangle-hill","name":"Triangle Hill / Hill 598","mapPixel":[356,123],"elevation":598.0,"confidence":"confirmed"},
+    {"id":"pikes-peak","name":"Pike's Peak","mapPixel":[307,65],"elevation":570.0,"confidence":"probable"},
+    {"id":"jane-russell","name":"Jane Russell Hill","mapPixel":[397,84],"elevation":558.0,"confidence":"probable"},
+    {"id":"sandy-ridge","name":"Sandy Ridge","mapPixel":[408,132],"elevation":548.0,"confidence":"probable"},
+    {"id":"sniper-ridge","name":"Sniper Ridge / Hill 537.7","mapPixel":[487,48],"elevation":537.7,"confidence":"confirmed"},
+    {"id":"kumhwa","name":"Kumhwa valley","mapPixel":[340,430],"elevation":235.0,"confidence":"inferred"}
+  ]
+}

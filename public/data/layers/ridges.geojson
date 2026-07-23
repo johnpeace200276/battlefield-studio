@@ -1,0 +1,5 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"id":"triangle-main-ridge","confidence":"probable"},"geometry":{"type":"LineString","coordinates":[[307,65],[330,92],[356,123],[379,111],[397,84]]}},
+{"type":"Feature","properties":{"id":"sandy-ridge-line","confidence":"probable"},"geometry":{"type":"LineString","coordinates":[[356,123],[408,132],[445,151]]}},
+{"type":"Feature","properties":{"id":"sniper-ridge-line","confidence":"probable"},"geometry":{"type":"LineString","coordinates":[[397,84],[444,61],[487,48]]}}
+]}

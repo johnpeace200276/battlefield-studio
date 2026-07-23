@@ -1,0 +1,7 @@
+{"type":"FeatureCollection","features":[
+{"type":"Feature","properties":{"id":"triangle-hill","name":"Triangle Hill / Hill 598","confidence":"confirmed"},"geometry":{"type":"Point","coordinates":[356,123]}},
+{"type":"Feature","properties":{"id":"pikes-peak","name":"Pike's Peak","confidence":"probable"},"geometry":{"type":"Point","coordinates":[307,65]}},
+{"type":"Feature","properties":{"id":"jane-russell","name":"Jane Russell Hill","confidence":"probable"},"geometry":{"type":"Point","coordinates":[397,84]}},
+{"type":"Feature","properties":{"id":"sandy-ridge","name":"Sandy Ridge","confidence":"probable"},"geometry":{"type":"Point","coordinates":[408,132]}},
+{"type":"Feature","properties":{"id":"sniper-ridge","name":"Sniper Ridge / Hill 537.7","confidence":"confirmed"},"geometry":{"type":"Point","coordinates":[487,48]}}
+]}

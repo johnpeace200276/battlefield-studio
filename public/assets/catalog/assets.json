@@ -1,0 +1,32 @@
+{
+  "schemaVersion": "0.3",
+  "project": "Triangle Hill Digital Reconstruction",
+  "assets": [
+    {
+      "id": "G-001",
+      "name": "Coast Land Rocks 04",
+      "category": "ground",
+      "subtype": "rocky coastal ground photogrammetry",
+      "source": "Poly Haven",
+      "license": "CC0",
+      "sourceFile": "public/assets/r001/coast_land_rocks_04_1k.gltf",
+      "authoredScaleMeters": true,
+      "status": "technology-reference",
+      "triangleHillSuitability": "rejected",
+      "rejectionReason": "Rounded, wet coastal pebbles do not match the fractured, dry granite terrain required for Triangle Hill.",
+      "allowedUses": [
+        "loader validation",
+        "PBR calibration",
+        "LOD benchmark",
+        "ground scan inspection"
+      ],
+      "requiredReviews": [
+        "technical",
+        "geological",
+        "historical",
+        "performance"
+      ]
+    }
+  ],
+  "studio": "Triangle Hill Studio"
+}

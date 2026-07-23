@@ -1,0 +1,12 @@
+{
+  "ridgeLines": [
+    {"id":"triangle-main-ridge","confidence":"probable","points":[[307,65],[330,92],[356,123],[379,111],[397,84]]},
+    {"id":"sandy-ridge-line","confidence":"probable","points":[[356,123],[408,132],[445,151]]},
+    {"id":"sniper-ridge-line","confidence":"probable","points":[[397,84],[444,61],[487,48]]}
+  ],
+  "attackRoutes": [
+    {"id":"south-approach-triangle","name":"South approach to Triangle Hill","confidence":"inferred","points":[[345,310],[350,245],[353,185],[356,123]]},
+    {"id":"south-east-approach-sandy","name":"South-east approach to Sandy Ridge","confidence":"inferred","points":[[465,300],[445,220],[425,170],[408,132]]},
+    {"id":"east-approach-sniper","name":"Eastern approach to Sniper Ridge","confidence":"inferred","points":[[560,180],[530,120],[487,48]]}
+  ]
+}
